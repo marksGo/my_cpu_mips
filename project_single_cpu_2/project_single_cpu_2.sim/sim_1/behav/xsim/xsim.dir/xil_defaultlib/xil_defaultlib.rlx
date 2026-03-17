@@ -1,0 +1,13 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+C:/Users/34042/Desktop/single_cpu/alu.v,1702049454,verilog,,C:/Users/34042/Desktop/single_cpu/control_unit.v,,alu,,,,,,,,
+C:/Users/34042/Desktop/single_cpu/control_unit.v,1705933546,verilog,,C:/Users/34042/Desktop/single_cpu/data_mem.v,,alu_dec;control_unit;main_dec,,,,,,,,
+C:/Users/34042/Desktop/single_cpu/cpu.v,1705996990,verilog,,,,cpu,,,,,,,,
+C:/Users/34042/Desktop/single_cpu/data_mem.v,1702264286,verilog,,C:/Users/34042/Desktop/single_cpu/ins_mem.v,,data_mem,,,,,,,,
+C:/Users/34042/Desktop/single_cpu/ins_mem.v,1705928125,verilog,,C:/Users/34042/Desktop/single_cpu/pc.v,,ins_mem,,,,,,,,
+C:/Users/34042/Desktop/single_cpu/pc.v,1702201298,verilog,,C:/Users/34042/Desktop/single_cpu/reg_file.v,,pc,,,,,,,,
+C:/Users/34042/Desktop/single_cpu/reg_file.v,1702049305,verilog,,C:/Users/34042/Desktop/single_cpu/utils.v,,reg_file,,,,,,,,
+C:/Users/34042/Desktop/single_cpu/utils.v,1705918189,verilog,,C:/Users/34042/Desktop/single_cpu/cpu.v,,adder;clk_div;count_four;mux2;mux4;mux4_16bit;mux4_4bit;mux4_5bit;mux_PCsrc;sign_zero_ext,,,,,,,,
+C:/Users/34042/project_single_cpu_2/project_single_cpu_2.sim/sim_1/behav/xsim/glbl.v,1590624368,verilog,,,,glbl,,,,,,,,

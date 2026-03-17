@@ -1,0 +1,342 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.1 (win64) Build 2902540 Wed May 27 19:54:49 MDT 2020
+| Date         : Sat Jan 13 19:38:50 2024
+| Host         : DESKTOP-J97RINP running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file display_7seg_control_sets_placed.rpt
+| Design       : display_7seg
+| Device       : xc7a35t
+-----------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |   264 |
+|    Minimum number of control sets                        |   264 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    23 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |   264 |
+| >= 0 to < 4        |     2 |
+| >= 4 to < 6        |     1 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |   256 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     4 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               4 |            3 |
+| No           | No                    | Yes                    |               4 |            2 |
+| No           | Yes                   | No                     |              57 |           16 |
+| Yes          | No                    | No                     |            2048 |         1183 |
+| Yes          | No                    | Yes                    |              32 |           26 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++------------------+-----------------------------------------------------+---------------------------+------------------+----------------+--------------+
+|   Clock Signal   |                    Enable Signal                    |      Set/Reset Signal     | Slice Load Count | Bel Load Count | Bels / Slice |
++------------------+-----------------------------------------------------+---------------------------+------------------+----------------+--------------+
+|  ger/clk_d1/CLK  |                                                     |                           |                1 |              2 |         2.00 |
+|  CLK_IBUF_BUFG   |                                                     |                           |                2 |              2 |         1.00 |
+|  ger/clk_d1/CLK  |                                                     | reset_IBUF                |                2 |              4 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_163[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_16[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_169[0] |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_17[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_5[0]   |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_60[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_235[0] |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_253[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_26[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_249[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_252[0] |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_36[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_238[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_24[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_245[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_37[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_39[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_38[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_239[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_250[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_34[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_236[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_40[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_244[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_30[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_41[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_45[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_48[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_53[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_55[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_50[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_56[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_52[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_58[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_6[0]   |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_57[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_3[0]   |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_31[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_32[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_44[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_61[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_62[0]  |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_240[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_243[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_51[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_49[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_237[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_254[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_241[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_59[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_54[0]  |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_248[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_63[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_25[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_251[0] |                           |                1 |              8 |         8.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_242[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_27[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_33[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_35[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_46[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_246[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_247[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_42[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_43[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_4[0]   |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_47[0]  |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_28[0]  |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_29[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_82[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_70[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_72[0]  |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_9[0]   |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_65[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_90[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_64[0]  |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_67[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_73[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_77[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_92[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_68[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_93[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_71[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_87[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_97[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_95[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_74[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_66[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_91[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_98[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_89[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_86[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_69[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_94[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_96[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_7[0]   |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_80[0]  |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_76[0]  |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_99[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_88[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_79[0]  |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_84[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_8[0]   |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_83[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_85[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_75[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_78[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_81[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_222[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_188[0] |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_184[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_223[0] |                           |                1 |              8 |         8.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_225[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_226[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_207[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_180[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_2[0]   |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_213[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_197[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_18[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_20[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_205[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_227[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_228[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_23[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_230[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_229[0] |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_231[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_198[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_212[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_232[0] |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_233[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_210[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_234[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_181[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_216[0] |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_183[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_211[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_203[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_208[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_217[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_218[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_193[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_19[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_191[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_22[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_192[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_220[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_182[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_186[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_190[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_187[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_199[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_214[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_224[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_178[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_202[0] |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_179[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_185[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_189[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_194[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_204[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_196[0] |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_209[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_200[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_201[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_206[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_21[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_219[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_221[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_195[0] |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_215[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/E[0]                 |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_0[0]   |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_1[0]   |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_10[0]  |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_114[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_120[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_104[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_127[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_137[0] |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_143[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_147[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_15[0]  |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_100[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_124[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_113[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_126[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_13[0]  |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_101[0] |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_125[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_111[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_141[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_109[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_122[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_11[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_138[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_145[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_148[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_150[0] |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_119[0] |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_142[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_135[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_151[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_153[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_129[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_155[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_116[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_131[0] |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_132[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_134[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_106[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_108[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_139[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_14[0]  |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_146[0] |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_149[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_152[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_107[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_12[0]  |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_123[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_128[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_133[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_136[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_157[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_103[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_110[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_105[0] |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_112[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_115[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_117[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_118[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_102[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_121[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_130[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_140[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_144[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_154[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_156[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_158[0] |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_170[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_173[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_176[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_171[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_177[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_172[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_162[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_160[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_174[0] |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_161[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_175[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_164[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_166[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_165[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_167[0] |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_168[0] |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/RAM[0][7]_i_5_159[0] |                           |                7 |              8 |         1.14 |
+|  CLK_IBUF_BUFG   |                                                     | ger/clk_d1/clear          |                4 |             13 |         3.25 |
+|  CLK_IBUF_BUFG   |                                                     | deb/count_high[0]_i_1_n_0 |                6 |             22 |         3.67 |
+|  CLK_IBUF_BUFG   |                                                     | button_IBUF               |                6 |             22 |         3.67 |
+|  single_clk_BUFG | sing_cycle_cpu/program_counter/PCWre                | reset_IBUF                |               26 |             32 |         1.23 |
+| ~single_clk_BUFG | sing_cycle_cpu/program_counter/p_0_in__0            |                           |               12 |             96 |         8.00 |
++------------------+-----------------------------------------------------+---------------------------+------------------+----------------+--------------+
+
+

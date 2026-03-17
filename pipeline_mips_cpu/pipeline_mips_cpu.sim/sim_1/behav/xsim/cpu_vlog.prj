@@ -1,0 +1,18 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../Desktop/pipel__cpu/alu.v" \
+"../../../../../Desktop/pipel__cpu/branch_cmp.v" \
+"../../../../../Desktop/pipel__cpu/control_unit.v" \
+"../../../../../Desktop/pipel__cpu/data_mem.v" \
+"../../../../../Desktop/pipel__cpu/hazard_unit.v" \
+"../../../../../Desktop/pipel__cpu/ins_mem.v" \
+"../../../../../Desktop/pipel__cpu/pc.v" \
+"../../../../../Desktop/pipel__cpu/reg_file.v" \
+"../../../../../Desktop/pipel__cpu/utils.v" \
+"../../../../../Desktop/pipel__cpu/cpu.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

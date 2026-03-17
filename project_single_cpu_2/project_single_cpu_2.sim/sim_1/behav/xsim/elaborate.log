@@ -1,0 +1,27 @@
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto 5d0687814ec04ae0b7693b2c0a64b8ad --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot cpu_behav xil_defaultlib.cpu xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.pc
+Compiling module xil_defaultlib.ins_mem
+Compiling module xil_defaultlib.main_dec
+Compiling module xil_defaultlib.alu_dec
+Compiling module xil_defaultlib.control_unit
+Compiling module xil_defaultlib.mux4_5bit
+Compiling module xil_defaultlib.reg_file
+Compiling module xil_defaultlib.mux2
+Compiling module xil_defaultlib.sign_zero_ext
+Compiling module xil_defaultlib.alu
+Compiling module xil_defaultlib.data_mem
+Compiling module xil_defaultlib.mux4
+Compiling module xil_defaultlib.adder
+Compiling module xil_defaultlib.mux_PCsrc
+Compiling module xil_defaultlib.cpu
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot cpu_behav

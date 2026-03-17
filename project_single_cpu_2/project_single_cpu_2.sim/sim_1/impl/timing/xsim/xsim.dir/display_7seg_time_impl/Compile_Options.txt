@@ -1,0 +1,1 @@
+-wto "5d0687814ec04ae0b7693b2c0a64b8ad" --debug "typical" --relax --mt "2" --maxdelay -L "xil_defaultlib" -L "simprims_ver" -L "secureip" --snapshot "display_7seg_time_impl" -transport_int_delays -pulse_r "0" -pulse_int_r "0" -pulse_e "0" -pulse_int_e "0" "xil_defaultlib.display_7seg" "xil_defaultlib.glbl" -log "elaborate.log" 

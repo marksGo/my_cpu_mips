@@ -1,0 +1,344 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.1 (win64) Build 2902540 Wed May 27 19:54:49 MDT 2020
+| Date         : Sat Jan 13 18:58:26 2024
+| Host         : DESKTOP-J97RINP running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file basys3_control_sets_placed.rpt
+| Design       : basys3
+| Device       : xc7a35t
+------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |   266 |
+|    Minimum number of control sets                        |   266 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    30 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |   266 |
+| >= 0 to < 4        |     2 |
+| >= 4 to < 6        |     1 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |   256 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     6 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               4 |            3 |
+| No           | No                    | Yes                    |             437 |          172 |
+| No           | Yes                   | No                     |              57 |           16 |
+| Yes          | No                    | No                     |            2048 |         1369 |
+| Yes          | No                    | Yes                    |              96 |           50 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++------------------+-----------------------------------------+---------------------------+------------------+----------------+--------------+
+|   Clock Signal   |              Enable Signal              |      Set/Reset Signal     | Slice Load Count | Bel Load Count | Bels / Slice |
++------------------+-----------------------------------------+---------------------------+------------------+----------------+--------------+
+|  ger/clk_d1/CLK  |                                         |                           |                1 |              2 |         2.00 |
+|  CLK_IBUF_BUFG   |                                         |                           |                2 |              2 |         1.00 |
+|  ger/clk_d1/CLK  |                                         | reset_IBUF                |                1 |              4 |         4.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_5[0]    |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_6[0]    |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_8[0]    |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[6]_4[0]        |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_9[0]    |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_7[0]    |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_26[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_37[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_38[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_13[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_10[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_16[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_19[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_2[0]        |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/E[0]                    |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_25[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_27[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_28[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_29[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_31[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_22[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_12[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_3[0]        |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_11[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_14[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_15[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_20[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_21[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_17[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_18[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_30[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_32[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_34[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_33[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_23[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_35[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_24[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_36[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_21[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_1[0]        |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_48[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_0[0]        |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_53[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_7[0]        |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_8[0]        |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_47[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_41[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_44[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_12[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_61[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_5[0]        |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_46[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_57[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_43[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_63[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_58[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_16[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_13[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_64[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_40[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_49[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_52[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_60[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_10[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_14[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_15[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_51[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_50[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_39[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_4[0]        |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_45[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_54[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_6[0]        |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_62[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_9[0]        |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_17[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_59[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_55[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_56[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_65[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[0]_42[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_11[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_18[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_19[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_2[0]        |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_20[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_41[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_62[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_45[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_75[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_35[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_37[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_70[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_68[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_77[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_40[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_71[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_50[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_64[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_44[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_23[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_58[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_29[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_76[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_79[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_8[0]        |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_33[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_43[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_5[0]        |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_27[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_56[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_74[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_31[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_78[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_25[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_28[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_6[0]        |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_4[0]        |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_34[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_36[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_32[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_47[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_53[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_55[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_46[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_63[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_49[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_67[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_65[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_42[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_38[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_22[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_30[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_54[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_57[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_51[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_66[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_26[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_39[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_24[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_52[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_59[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_60[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_48[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_69[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_7[0]        |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_73[0]       |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_61[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_3[0]        |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_72[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[3]_rep__4_0[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[1]_9[0]        |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_24[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_49[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_54[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_20[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_57[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_59[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_62[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_29[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_5[0]        |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_28[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_63[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_47[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_15[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_3[0]        |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_31[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_32[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_34[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_39[0]       |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_22[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_52[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_11[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_2[0]        |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_18[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_43[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_46[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_53[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_17[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[3]_rep__4_3[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_41[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_38[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_48[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_55[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_58[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_26[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_36[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_19[0]       |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_42[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_13[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_16[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_27[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_35[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_12[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_21[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_44[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_45[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_0[0]        |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_40[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_50[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[3]_rep__4_1[0] |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[3]_rep__4_2[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_23[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_51[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_56[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_25[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_6[0]        |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_60[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_61[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_1[0]        |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_33[0]       |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_10[0]       |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_14[0]       |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_37[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_4[0]        |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_30[0]       |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[6]_0[0]        |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_rep_6[0]    |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[5]_rep__0_0[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[6]_6[0]        |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_rep_3[0]    |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_rep_7[0]    |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[5]_rep__2_0[0] |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_rep_5[0]    |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[5]_rep__3_0[0] |                           |                8 |              8 |         1.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[5]_rep__3_1[0] |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_rep_2[0]    |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[6]_5[0]        |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_1[0]    |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_rep_4[0]    |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_11[0]   |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_13[0]   |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_8[0]        |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_10[0]   |                           |                6 |              8 |         1.33 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_17[0]   |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_18[0]   |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_0[0]    |                           |                2 |              8 |         4.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_7[0]        |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_rep_0[0]    |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_9[0]        |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[5]_rep__0_2[0] |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[6]_2[0]        |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[6]_3[0]        |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_12[0]   |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_14[0]   |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_15[0]   |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[5]_rep__0_1[0] |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_16[0]   |                           |                5 |              8 |         1.60 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_2[0]    |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_20[0]   |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_3[0]    |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[6]_7[0]        |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[6]_1[0]        |                           |                3 |              8 |         2.67 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[4]_rep_1[0]    |                           |                4 |              8 |         2.00 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_19[0]   |                           |                7 |              8 |         1.14 |
+| ~single_clk_BUFG | pipel_cpu/r1E_M/dout_reg[7]_rep_4[0]    |                           |                3 |              8 |         2.67 |
+|  CLK_IBUF_BUFG   |                                         | ger/clk_d1/clear          |                4 |             13 |         3.25 |
+|  CLK_IBUF_BUFG   |                                         | deb/count_high[0]_i_1_n_0 |                6 |             22 |         3.67 |
+|  CLK_IBUF_BUFG   |                                         | button_IBUF               |                6 |             22 |         3.67 |
+|  single_clk_BUFG | pipel_cpu/program_counter/pcWr0         | reset_IBUF                |               12 |             32 |         2.67 |
+|  single_clk_BUFG | pipel_cpu/controller/r1_c/dout_reg[0]_0 | reset_IBUF                |               38 |             64 |         1.68 |
+| ~single_clk_BUFG | pipel_cpu/r3M_W/p_0_in__0               |                           |               12 |             96 |         8.00 |
+|  single_clk_BUFG |                                         | reset_IBUF                |              171 |            433 |         2.53 |
++------------------+-----------------------------------------+---------------------------+------------------+----------------+--------------+
+
+

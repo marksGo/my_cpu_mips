@@ -1,0 +1,38 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/pipel__cpu/alu.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/pipel__cpu/branch_cmp.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module branch_cmp
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/pipel__cpu/control_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module main_dec
+INFO: [VRFC 10-311] analyzing module alu_dec
+INFO: [VRFC 10-311] analyzing module control_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/pipel__cpu/data_mem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module data_mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/pipel__cpu/hazard_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module hazard_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/pipel__cpu/ins_mem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ins_mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/pipel__cpu/pc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/pipel__cpu/reg_file.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module reg_file
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/pipel__cpu/utils.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adder
+INFO: [VRFC 10-311] analyzing module mux2
+INFO: [VRFC 10-311] analyzing module mux_PCsrc
+INFO: [VRFC 10-311] analyzing module mux3
+INFO: [VRFC 10-311] analyzing module mux4
+INFO: [VRFC 10-311] analyzing module mux4_4bit
+INFO: [VRFC 10-311] analyzing module mux4_5bit
+INFO: [VRFC 10-311] analyzing module count_four
+INFO: [VRFC 10-311] analyzing module clk_div
+INFO: [VRFC 10-311] analyzing module mux4_16bit
+INFO: [VRFC 10-311] analyzing module sign_zero_ext
+INFO: [VRFC 10-311] analyzing module flopenrc
+INFO: [VRFC 10-311] analyzing module flopenr
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/pipel__cpu/cpu.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cpu
+WARNING: [VRFC 10-3248] data object 'write_regM' is already declared [C:/Users/34042/Desktop/pipel__cpu/cpu.v:39]
+WARNING: [VRFC 10-3703] second declaration of 'write_regM' ignored [C:/Users/34042/Desktop/pipel__cpu/cpu.v:39]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/pipeline_mips_cpu/pipeline_mips_cpu.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

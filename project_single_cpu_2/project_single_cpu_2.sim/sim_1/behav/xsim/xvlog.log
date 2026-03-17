@@ -1,0 +1,29 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/single_cpu/alu.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/single_cpu/control_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module main_dec
+INFO: [VRFC 10-311] analyzing module alu_dec
+INFO: [VRFC 10-311] analyzing module control_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/single_cpu/data_mem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module data_mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/single_cpu/ins_mem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ins_mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/single_cpu/pc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/single_cpu/reg_file.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module reg_file
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/single_cpu/utils.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adder
+INFO: [VRFC 10-311] analyzing module mux2
+INFO: [VRFC 10-311] analyzing module mux_PCsrc
+INFO: [VRFC 10-311] analyzing module mux4
+INFO: [VRFC 10-311] analyzing module mux4_4bit
+INFO: [VRFC 10-311] analyzing module mux4_5bit
+INFO: [VRFC 10-311] analyzing module count_four
+INFO: [VRFC 10-311] analyzing module clk_div
+INFO: [VRFC 10-311] analyzing module mux4_16bit
+INFO: [VRFC 10-311] analyzing module sign_zero_ext
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/Desktop/single_cpu/cpu.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cpu
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/34042/project_single_cpu_2/project_single_cpu_2.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

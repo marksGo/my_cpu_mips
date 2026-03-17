@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../Desktop/single_cpu/alu.v" \
+"../../../../../Desktop/single_cpu/control_unit.v" \
+"../../../../../Desktop/single_cpu/data_mem.v" \
+"../../../../../Desktop/single_cpu/ins_mem.v" \
+"../../../../../Desktop/single_cpu/pc.v" \
+"../../../../../Desktop/single_cpu/reg_file.v" \
+"../../../../../Desktop/single_cpu/utils.v" \
+"../../../../../Desktop/single_cpu/cpu.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,15 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+C:/Users/34042/Desktop/pipel__cpu/alu.v,1703422858,verilog,,C:/Users/34042/Desktop/pipel__cpu/branch_cmp.v,,alu,,,,,,,,
+C:/Users/34042/Desktop/pipel__cpu/branch_cmp.v,1703423482,verilog,,C:/Users/34042/Desktop/pipel__cpu/control_unit.v,,branch_cmp,,,,,,,,
+C:/Users/34042/Desktop/pipel__cpu/control_unit.v,1703662443,verilog,,C:/Users/34042/Desktop/pipel__cpu/data_mem.v,,alu_dec;control_unit;main_dec,,,,,,,,
+C:/Users/34042/Desktop/pipel__cpu/cpu.v,1706182335,verilog,,,,cpu,,,,,,,,
+C:/Users/34042/Desktop/pipel__cpu/data_mem.v,1702264286,verilog,,C:/Users/34042/Desktop/pipel__cpu/hazard_unit.v,,data_mem,,,,,,,,
+C:/Users/34042/Desktop/pipel__cpu/hazard_unit.v,1706201429,verilog,,C:/Users/34042/Desktop/pipel__cpu/ins_mem.v,,hazard_unit,,,,,,,,
+C:/Users/34042/Desktop/pipel__cpu/ins_mem.v,1703735803,verilog,,C:/Users/34042/Desktop/pipel__cpu/pc.v,,ins_mem,,,,,,,,
+C:/Users/34042/Desktop/pipel__cpu/pc.v,1703402332,verilog,,C:/Users/34042/Desktop/pipel__cpu/reg_file.v,,pc,,,,,,,,
+C:/Users/34042/Desktop/pipel__cpu/reg_file.v,1702049305,verilog,,C:/Users/34042/Desktop/pipel__cpu/utils.v,,reg_file,,,,,,,,
+C:/Users/34042/Desktop/pipel__cpu/utils.v,1705143326,verilog,,C:/Users/34042/Desktop/pipel__cpu/cpu.v,,adder;clk_div;count_four;flopenr;flopenrc;mux2;mux3;mux4;mux4_16bit;mux4_4bit;mux4_5bit;mux_PCsrc;sign_zero_ext,,,,,,,,
+C:/Users/34042/pipeline_mips_cpu/pipeline_mips_cpu.sim/sim_1/behav/xsim/glbl.v,1590624368,verilog,,,,glbl,,,,,,,,
